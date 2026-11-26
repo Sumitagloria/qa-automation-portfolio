@@ -1,0 +1,22 @@
+{
+  "name": "playwright-advanced-framework",
+  "version": "1.0.0",
+  "description": "UI automation framework using Playwright and TypeScript with planned API and database testing modules",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test tests/ui",
+    "test:api": "npx playwright test tests/api",
+    "test:e2e": "npx playwright test tests/e2e",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "@types/node": "^26.6.6"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}
